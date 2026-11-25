@@ -18,7 +18,7 @@ The [route tutorial](https://raw.githubusercontent.com/wiki/skynet-core/Vellum.j
 | Animate and scrub a translucent market panel | [Script](https://raw.githubusercontent.com/wiki/skynet-core/Vellum.jl/assets/glass_market.jl) | [Notebook](https://raw.githubusercontent.com/wiki/skynet-core/Vellum.jl/assets/glass_market.ipynb) |
 | Build a glass toolbar with hover, press, cancellation and keyboard focus | [Script](https://raw.githubusercontent.com/wiki/skynet-core/Vellum.jl/assets/glass_controls.jl) | [Notebook](https://raw.githubusercontent.com/wiki/skynet-core/Vellum.jl/assets/glass_controls.ipynb) |
 
-Each workshop writes a standalone HTML application and its Wasm module in the working directory. The plot and reading light run offline. The chart needs network access for Binance market data. In a checkout, use `julia --project=. tutorials/candlesticks.jl` to start with the chart.
+Each workshop writes a standalone HTML application and its Wasm module in the working directory. The plot and reading light run offline. The chart needs network access for Binance market data. In a checkout, use `julia --project=environments/desktop tutorials/candlesticks.jl` to start with the chart.
 
 | Guide | What you can do |
 | --- | --- |
